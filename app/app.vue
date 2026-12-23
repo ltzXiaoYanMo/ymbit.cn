@@ -88,7 +88,7 @@ useSeoMeta({
             </a>
             <span class="hidden sm:inline">|</span>
             <a
-              href="https://icp.gov.moe/?keyword=20240848"
+              href="https://icp.gov.moe/20240848.html"
               target="_blank"
               rel="noopener noreferrer"
               class="hover:text-primary transition-colors"
